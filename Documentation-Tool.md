@@ -17,7 +17,7 @@ v3 is the latest stable release.
 Documentation
 -------------
 
-For more detailed information you can check our online documentation at https://docs.phpdoc.org/.
+For more detailed information you can check the online documentation at https://docs.phpdoc.org/.
 
 Features
 --------
