@@ -18,7 +18,8 @@ class class_name(){
 
 }
 
-=================================================== 
+
+
 
 **Opening and Closing PHP Tags #**
 When embedding multi-line PHP snippets within an HTML block, the PHP open and close tags must be on a line by themselves.
@@ -45,7 +46,10 @@ function foo() {
 	if ( $a === $b ) { ?>
 <some html>
 <?php }
-===================================================
+
+
+
+
 
 **Brace Style #**
 Braces shall be used for all blocks in the style shown here:
@@ -77,7 +81,10 @@ if ( condition ) {
 foreach ( $items as $item ) {
     process_item( $item );
 }
-===================================================
+
+
+
+
 
 **Indentation #**
 Your indentation should always reflect logical structure. Use real tabs and not spaces, as this allows the most flexibility across clients.
@@ -87,14 +94,18 @@ Exception: if you have a block of code that would be more readable if things are
 [tab]$foo2  = 'somevalue2';
 [tab]$foo34 = 'somevalue3';
 [tab]$foo5  = 'somevalue4';
-===================================================
+
+
+
+
 
 **Single and Double Quotes #**
 Use single and double quotes when appropriate. If you’re not evaluating anything in the string, use single quotes. You should almost never have to escape quotes in a string, because you can just alternate your quoting style, like so:
 
 echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
 echo "<a href='$link' title='$linktitle'>$linkname</a>";
-===================================================
+
+
 
 
 
