@@ -24,7 +24,7 @@ Actions
 * 6. Come up with at least one Documentation Tool (Two If Possible)
 
 |  Actions  |  Allocated Team Member(s)  |  Deadline  |
-|-----------|----------------------------|------------|
+|:---------:|:--------------------------:|:----------:|
 | Action 01 |             BM1            | 26/07/2021 | 
 | Action 02 |             BM1            | 26/07/2021 |
 | Action 03 |             BM1            | 26/07/2021 |  
