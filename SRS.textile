@@ -8,8 +8,12 @@ Sowad Ahmed Amit - 1731796642
 North South University
 Software Engineering (CSE - 327)
 04, July 2021
-i
+
+
+
+
 Contents
+
 Revision History 1
 1 Introduction 2
 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
@@ -28,18 +32,24 @@ Revision History 1
 3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
 Appendices 9
 A Glossary 10
-1
+
+
+
+
 Revision History
 Revision Date Author(s) Description
 1.0 25.07.2021 Md. Tarif Hossain Introduction
 2.0 25.07.2021 B M M Bari Requirements
 3.0 25.07.2021 Sowad Ahmed Description
-2
+
+
+
 Chapter 1
 Introduction
 Every house owner keeps a record of their tenants and rents on a ledger. Sometimes they don’t get accurate
 results and it’s a very hard task to record everything accurately. Here comes our “House Rental Management
 System” application. A user-friendly application and accessible from anywhere over the world.
+
 1.1 Purpose
 “House Rental Management System” is a web-based application. This application stores the information of
 tenants, rent information of every month. Admin and user both can use this application. Everyone can search,
@@ -47,10 +57,12 @@ store and get information by having a Unique ID. Each ID / Person / User / Admin
 with the sign-in ID so that the information can be secured. Today we are living in the first world where everyone
 uses a device. Everyone uses software or application to store data and receive information. The world is
 surrounded by software and applications.
+
 1.2 Intended Audience
 • Developers
 • Project Testers
 • Marketing Department
+
 1.3 Intended Use
 1. Developers:
 Developers can use this SRS to easily understand what’s the project about, which part they should focus
@@ -62,7 +74,8 @@ be looking for.
 3. Marketing Department:
 Marketing department can use this SRS to get an idea about what they are going to promote and what
 are the features of this project and how this features will help the clients or users.
-Chapter 1: Introduction 3
+
+
 1.4 Product Scope
 Basically this web application is for the house owners who can easily store data and come up with a better
 output or calculation at the end of the month also they can have the calculation total for the year also. It
@@ -80,28 +93,38 @@ information (Tenant Information)
 • Flat information – By entering flat ID, user/Admin can find the flat information (Such as Rent, SqureFeet,
 Advance Payment, and Availability.
 • Loan installment – Only admin can access to this feature and have the payment status and due amount.
+
+
+
 1.5 Risk Definition
 1. High Risk of security breach. As there will be stored lots of personal information anything can breach
 the security system.
 2. Too much users at the same time can cause server traffic.
-4
+
+
+
 Chapter 2
 Overall Description
+
+
 We are going to build a web based application that will provide the user friendly system of storing tenants
 data. One or many admin can own the application for that it will have a admin profile. One building owner
 can have this applications with his/her tenants profile. One flat owner can manage his/her monthly and yearly
 expenses and store information against the flat he owns. This is completely a new product and we are going
 to built it from scratch.
+
 2.1 User Classes and Characteristics
 There will be several kinds of users and their characteristics will be different according their user profile.
 • User can be an Admin
 • User can be a Building owner - who needs to manage his flats and tenants.
 • User can be a flat owner - who needs to manage his own flats information.
+
 2.2 User Needs
 As we are living in digital era where everything is easy than before. Every house or flat owner has to manage
 their own house, flats and the tenants also they have to pay utility bills, maintenance cost, security payments,
 loan installment deposit, anything can be done by using this application. Which will be much more user
 friendly and accessible to anyone
+
 2.3 Operating Environment
 Operating environment for the "House Rental Management System" is listed below.
 • Operating System (OS): Any kind of Operating System which supports browsing.
@@ -109,7 +132,8 @@ Operating environment for the "House Rental Management System" is listed below.
 • Server: Xampp
 • Language: Php, Html, CSS
 • Framework: Laravel
-Chapter 2: Overall Description 5
+
+
 2.4 Constraints
 • We will be develop the web application in Php language.
 • The developed system must work in client’s operating environment.
@@ -119,9 +143,11 @@ Chapter 2: Overall Description 5
 • Users have devices that support internet service.
 • Users have internet connection.
 • Users are familiar with Web browsing and can interact with website.
-6
+
+
 Chapter 3
 Requirements
+
 3.1 Functional Requirements
 1. As a user
 I want to keep track on the rent
@@ -134,6 +160,7 @@ so that, i don’t loose the calculation and know my exact income from the house
 paid.
 • There will be a verification from owner as this is an security issue. SSLCOMMERZ will be added
 later.
+
 2. As a user
 I want to have the information of the tenants
 so that, i can have the information and provide to the government officer if needed. (As per the
@@ -144,6 +171,7 @@ information to the police station.
 • There will be a form online with the Bangladesh police initial. Users must fill up the form according
 to the rule.
 • Owner will collect all the data and provide it to the police station via online.
+
 3. As a user
 I want to be able to pay the utility bills.
 so that, In this pandemic situation or any situation users/tenants can pay their bill via online. No need
@@ -153,12 +181,13 @@ to go outside.
 • User have to select the billing month.
 • Must put the total amount shown on the actual bill.
 • User will get a confirmation message.
-Chapter 3: Requirements 7
+
 4. As a Owner
 I want to be able to update and delete information. so that, We get the valid information of the tenants.
 • Information is the most important and security issue on every purpose. This need to be secured.
 • Only owner will have the permission to add delete or update any kind of information.
 • Users/Tenants will apply for the change from their profile/portal.
+
 5. As a user
 I want to be able to have the information of my flats with all the facilities. so that, show them while i
 give rent to the tenants.
@@ -171,6 +200,7 @@ information page.
 the rent page.
 • After that the user/tenant will sign up for an account. or it will be automatic created when he do
 the flat registration.
+
 6. As a user
 I can be able to pay monthly house loan installment and we be able to keep track on the statement of
 loan to be disbursed.
@@ -178,33 +208,39 @@ loan to be disbursed.
 • There will be a statement of bank/personal that how much money do we have to pay to the bank
 or already paid.
 • Every month we will be able to pay the installment online as soon as we develop the SSLCOMMERZ.
-7. As a owner
+
+7. As an owner
 I want to be able to see the monthly and yearly income, So that, I can have the proper knowledge about
 my income and show it to the income tax.
 • Owner of the house/building/flat will be able to check the paid and unpaid house rents of every
-months.
-• Owner have to select month or year and the system will sort his search accordingly.
-• Owner can comment on each flats house or building tenants.
+month.
+• Owner has to select a month or year and the system will sort his search accordingly.
+• Owner can comment on each flats house or building tenant.
 • Owner can also notify anything in advance through that portal.
+
+
 3.2 Non Functional Requirements
 Performance Requirement:
 • The system must no accumulate high numbers of users without any fault.
 • Response to any kind of interactions must take no longer than 2 seconds to appear on the screen (If full
 internet connectivity).
+
 Security Requirements:
-Chapter 3: Requirements 8
 • System should be have secured database.
 • Normal users could be read and write information only. They won’t be allowed to Edit or Modify any
 existing information.
 • Owners/Tenants must be go through confirmation to edit or change the personal information.
+
 Error Handling:
 • Operating system must handle expected or non-expected errors in ways that prevent loss in information
 and long down time period.
 Safety Requirements:
-• System use mist not cause any harm to human users.
+• System use must not cause any harm to human users.
+
+
 Appendices
-9
-10
+
+
 Appendix A
 Glossary
 SRS: A software requirements specification (SRS) is a description of a software system to be developed. The
