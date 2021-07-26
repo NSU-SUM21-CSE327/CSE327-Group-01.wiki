@@ -12,11 +12,11 @@ Software Engineering (CSE - 327)
 
 
 Revision History
-|Revision| Date | Author(s) | Description  |
-|:--------:|:------:|:-----------:|:--------------:|
-|1.0| 25.07.2021 | Md. Tarif Hossain | Introduction |
-|2.0| 25.07.2021 | B M M Bari | Requirements |
-|3.0| 25.07.2021 | Sowad Ahmed | Description |
+| Revision |    Date    |     Author(s)     | Description  |
+|----------|------------|-------------------|--------------|
+|    1.0   | 25.07.2021 | Md. Tarif Hossain | Introduction |
+|    2.0   | 25.07.2021 |    B M M Bari     | Requirements |
+|    3.0   | 25.07.2021 |    Sowad Ahmed    | Description  |
 
 
 
